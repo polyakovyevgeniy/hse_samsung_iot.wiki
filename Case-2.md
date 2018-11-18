@@ -15,7 +15,9 @@
 ### Странички со справочной информацией
 1. Испольщование WiFi шилда: https://www.arduino.cc/en/Guide/ArduinoWiFiShield
 2. Работа с MQTT в ардуино:https://www.hivemq.com/blog/mqtt-client-library-encyclopedia-arduino-pubsubclient/
-1. Подключение по SSH: http://fkn.ktu10.com/?q=node/8835
+3. Подключение по SSH: http://fkn.ktu10.com/?q=node/8835
+4. Работа с MQTT в Python: https://www.hivemq.com/blog/mqtt-client-library-paho-python
+5. Отправка e-mail в Python: http://naelshiab.com/tutorial-send-email-python/
 
 ### Адаптация к реальной задаче
 Реальная задача выглядить примерно похожим образом. Могут отличаться способы оповещения, например подача звукового сигнала, отправка смс или сообщения в месенджер, а так же включение различных приборов, например осушителя или увлажнителя воздуха, системы кондиционирования и вентиляции
