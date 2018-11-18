@@ -14,6 +14,7 @@
 
 ### Странички со справочной информацией
 1. Испольщование WiFi шилда: https://www.arduino.cc/en/Guide/ArduinoWiFiShield
+2. Работа с MQTT в ардуино:https://www.hivemq.com/blog/mqtt-client-library-encyclopedia-arduino-pubsubclient/
 1. Подключение по SSH: http://fkn.ktu10.com/?q=node/8835
 
 ### Адаптация к реальной задаче
