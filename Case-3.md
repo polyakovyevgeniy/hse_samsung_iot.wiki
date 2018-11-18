@@ -13,5 +13,5 @@
 Ко второму ардуино (находиться в помещении), подключен светодиод. Происходит подключение к серверу, и опрос канала. По пришедшей информации ардуино определяет какую частоту мигания светодиода необходимо установить.
 
 ### Странички со справочной информацией
-1.Испольщование WiFi шилда: https://www.arduino.cc/en/Guide/ArduinoWiFiShield
+1.Использование WiFi шилда: https://www.arduino.cc/en/Guide/ArduinoWiFiShield
 2. Работа с MQTT в ардуино:https://www.hivemq.com/blog/mqtt-client-library-encyclopedia-arduino-pubsubclient/
