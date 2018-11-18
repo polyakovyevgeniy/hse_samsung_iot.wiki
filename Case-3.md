@@ -13,8 +13,9 @@
 Ко второму ардуино (находиться в помещении), подключен светодиод. Происходит подключение к серверу, и опрос канала. По пришедшей информации ардуино определяет какую частоту мигания светодиода необходимо установить.
 
 ### Странички со справочной информацией
-1.Использование WiFi шилда: https://www.arduino.cc/en/Guide/ArduinoWiFiShield
-2. Работа с MQTT в ардуино:https://www.hivemq.com/blog/mqtt-client-library-encyclopedia-arduino-pubsubclient/
+1. Подключение фоторезистора: https://arduinomaster.ru/datchiki-arduino/photorezistor-arduino-datchik-sveta/
+2.Использование WiFi шилда: https://www.arduino.cc/en/Guide/ArduinoWiFiShield
+3. Работа с MQTT в ардуино:https://www.hivemq.com/blog/mqtt-client-library-encyclopedia-arduino-pubsubclient/
 
 ### Адаптация к реальной задаче
 Реальная задача будет выглядеть похожим образом, только вместо светодиода будет использоваться реле и настоящяя лампа освещения. В качестве средства настройки могла бы быть предусмотрена веб-страничка, с помощью которой можно было настраивать параметры.
