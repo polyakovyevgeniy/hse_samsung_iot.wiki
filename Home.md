@@ -34,6 +34,16 @@
 
 <img src="http://3dmodularsystems.com/2050-large_default/rgb-3-color-led-module-for-arduino-red-green-blue.jpg" alt="drawing" width="200"/>
 
+5. Макетная плата:
+
+<img src="http://carduino.ru/images/product_images/popup_images/2145_0.jpg" alt="drawing" width="300"/>
+
+6. Соединительные провода:
+
+<img src="https://static-eu.insales.ru/images/products/1/3852/6475532/A-JFM.JPG" alt="drawing" width="300"/>
+
+
+
 
 Для выполнения лабораторных работ, мы заменим датчики и другое оборудование аналогичным, без ущерба для понимания.
 
