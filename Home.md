@@ -1,6 +1,4 @@
-RPI:
-ip: 192.168.1.47
+Имеющееся оборудование:
+Arduino UNO, Ethernet Shield, датчик температуры и влажности (DHT11), фоторезистор, светодиод
 
-wi-fi
-ssid: edward_snowden
-pass: vesna2012
+![https://cf5.s3.souqcdn.com/item/2013/10/11/61/86/78/0/item_XL_6186780_3246529.jpg](Arduino UNO)
