@@ -26,19 +26,28 @@
 
 <img src="https://components101.com/sites/default/files/components/DHT11-Sensor.jpg" alt="drawing" width="100"/>
 
-3. Фоторезистор:
+3. Цифровой датчик температуры:
+
+<img src="https://www.wiltronics.com.au/wp-content/uploads/images/make-and-create/arduino-compatible-ard2-digital-temperature-sensor.jpg" alt="drawing" width="200"/>
+
+4. Фоторезистор:
 
 <img src="http://transistorz.ru/wp-content/uploads/2017/02/KY-018-photosensitive-sensor-module-light-module-detects-photosensitive-photosensitive-resistor-module-1.jpg" alt="drawing" width="200"/>
 
-4. Cветодиод:
+5. Датчик движения:
+
+<img src="https://besplatka.ua/aws/10/38/09/46/8120ee92826e.jpg" alt="drawing" width="200"/>
+
+
+6. Cветодиод:
 
 <img src="http://3dmodularsystems.com/2050-large_default/rgb-3-color-led-module-for-arduino-red-green-blue.jpg" alt="drawing" width="200"/>
 
-5. Макетная плата:
+7. Макетная плата:
 
 <img src="http://carduino.ru/images/product_images/popup_images/2145_0.jpg" alt="drawing" width="300"/>
 
-6. Соединительные провода:
+8. Соединительные провода:
 
 <img src="https://static-eu.insales.ru/images/products/1/3852/6475532/A-JFM.JPG" alt="drawing" width="300"/>
 
